@@ -1,4 +1,4 @@
-def estudar():
-    print(f"eu estudei portugues")
+def estudar(materia):
+    print(f"eu estudei {materia}")
 
-estudar()
+estudar("português")
